@@ -1,0 +1,15 @@
+{
+  "name": "blueprint-onet-crosswalk",
+  "version": "1.0.0",
+  "description": "O*NET occupation crosswalk pipeline for Blueprint career intelligence platform",
+  "main": "src/pipeline.js",
+  "scripts": {
+    "build": "node src/pipeline.js",
+    "validate": "node src/validate.js",
+    "test": "node tests/run-tests.js",
+    "stats": "node -e \"const d=require('./data/generated/crosswalk-stats.json'); console.table(d)\""
+  },
+  "keywords": ["onet", "occupations", "skills", "crosswalk", "career"],
+  "license": "UNLICENSED",
+  "private": true
+}
