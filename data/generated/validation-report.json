@@ -1,0 +1,20 @@
+{
+  "valid": true,
+  "errors": [],
+  "warnings": [],
+  "coverage": {
+    "occupations": 517,
+    "aliases": 20507,
+    "elements": 158,
+    "uniqueElementsUsed": 111,
+    "avgSkillsPerOcc": "16.6",
+    "avgAbilitiesPerOcc": "14.5",
+    "titleTestResolved": "18/20",
+    "titleTestUnresolved": [
+      "Data Analyst",
+      "UX Designer"
+    ],
+    "occsWithFewSkills": 0
+  },
+  "timestamp": "2026-02-24T00:02:29.197Z"
+}

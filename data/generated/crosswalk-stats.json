@@ -1,0 +1,21 @@
+{
+  "occupationCount": 517,
+  "aliasCount": 20507,
+  "elementCount": 158,
+  "sizeBytes": 4475441,
+  "byFamily": {
+    "Management": 54,
+    "Business & Financial Operations": 45,
+    "Computer & Mathematical": 31,
+    "Architecture & Engineering": 55,
+    "Life, Physical & Social Science": 59,
+    "Community & Social Service": 14,
+    "Legal": 7,
+    "Educational Instruction & Library": 61,
+    "Arts, Design, Entertainment": 38,
+    "Healthcare Practitioners": 82,
+    "Sales": 20,
+    "Office & Administrative Support": 51
+  },
+  "generated": "2026-02-24T00:02:29.151Z"
+}
